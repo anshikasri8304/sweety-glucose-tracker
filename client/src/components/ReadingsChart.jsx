@@ -20,8 +20,10 @@ export default function ReadingsChart({ readings }) {
     ...reading,
     position: Number(reading.date.slice(8)) + SLOT_ORDER.indexOf(reading.slot) / SLOT_ORDER.length,
   }));
-  const firstDay = Math.floor(points[0].position);
+  // Reports start on the 1st. Label every few days, up to the last day with data.
   const lastDay = Math.floor(points.at(-1).position);
+  const step = Math.ceil(lastDay / 10);
+  const days = Array.from({ length: Math.ceil(lastDay / step) }, (_, i) => 1 + i * step);
 
   return (
     <ResponsiveContainer width="100%" height={280}>
@@ -30,8 +32,8 @@ export default function ReadingsChart({ readings }) {
         <XAxis
           dataKey="position"
           type="number"
-          domain={[firstDay, lastDay + 1]}
-          allowDecimals={false}
+          domain={[1, lastDay + 0.75]}
+          ticks={days}
           tickLine={false}
           label={{ value: 'Day of month', position: 'insideBottom', offset: -10 }}
         />
