@@ -13,7 +13,7 @@ A small web app where a diabetes patient records up to 4 blood glucose readings 
 
 ## Install
 
-You need Node.js 22.12 or newer and PostgreSQL 14 or newer (or Docker).
+You need Node.js 22.22.2 or newer (or 24.15+) and PostgreSQL 14 or newer (or Docker).
 
 ```bash
 cd server && npm install
