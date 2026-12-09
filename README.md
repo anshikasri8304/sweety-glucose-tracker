@@ -95,7 +95,7 @@ Open http://localhost:4000. Stop with `docker compose down`.
 ### What I would improve with more time
 
 - Store the login token in an httpOnly cookie instead of `localStorage`.
-- Add rate limiting on login and password reset.
+- Add rate limiting on login, and add password reset.
 - Use versioned database migrations.
 - Store each user's time zone.
 
