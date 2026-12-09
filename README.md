@@ -62,6 +62,16 @@ npm test
 cd ../client
 npm test
 ```
+## Run with Docker
+
+Needs Docker Desktop, and `JWT_SECRET` set in `.env`.
+
+```bash
+docker compose up --build -d
+docker compose exec app npm run seed
+```
+
+Open http://localhost:4000. Stop with `docker compose down`.
 
 ## Notes
 
