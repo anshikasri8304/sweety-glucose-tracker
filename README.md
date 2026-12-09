@@ -4,6 +4,15 @@ A small web app where a diabetes patient records up to 4 blood glucose readings 
 
 **Stack:** React, Node.js + Express, PostgreSQL. Tests use Vitest, Supertest and React Testing Library.
 
+## Features
+
+- Sign up and log in; each user sees only their own readings.
+- Add, edit and delete readings, with validation.
+- Daily, month-to-date and previous-month reports.
+- Bonus: pagination, monthly line chart, form tests and Docker setup.
+
+Screenshots are in the [Screenshots](Screenshots) folder.
+
 ## Install
 Requires Node.js 22.22.2 or newer and PostgreSQL 14 or newer.
 
