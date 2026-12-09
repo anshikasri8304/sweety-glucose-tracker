@@ -99,4 +99,5 @@ Open http://localhost:4000. Stop with `docker compose down`.
 - Use versioned database migrations.
 - Store each user's time zone.
 
+##History reorganized into feature-based commits from the original development repo:https://github.com/anshikasri8304/glucose_tracker_sweety.git
 
